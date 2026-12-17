@@ -1,0 +1,7 @@
+[run]
+branch = True
+parallel = True
+source = start_gate
+
+[report]
+precision = 1

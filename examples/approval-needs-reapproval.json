@@ -1,0 +1,12 @@
+{
+  "status": "needs_reapproval",
+  "reviewer": "Fictional change lead",
+  "changed_files": [
+    {
+      "file": "check-rules.json",
+      "approved_sha256": "a1f3045f1bf6ffe060b76625119c0cfc34a7293a3c0782470b7aae33af32c801",
+      "current_sha256": "6b1c75f2b923913ee5564923bf520d8687e750da992f16a1d70700669523a570"
+    }
+  ],
+  "readiness_blockers": []
+}

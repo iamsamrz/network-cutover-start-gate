@@ -1,0 +1,13 @@
+{
+  "status": "blocked",
+  "reviewer": "Fictional change lead",
+  "changed_files": [],
+  "readiness_blockers": [
+    {
+      "code": "check_unresolved",
+      "check": "Site B replacement optics",
+      "check_status": "pending",
+      "reason": "Site B replacement optics is pending."
+    }
+  ]
+}
